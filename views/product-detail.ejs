@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>
+        <%= title %>
+    </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <%= product.name %>
+        </h1>
+    </header>
+
+    <main class="product-detail">
+        <div class="card large">
+            <h2>
+                <%= product.name %>
+            </h2>
+            <p><strong>Price:</strong> $<%= product.price %>
+            </p>
+            <p>
+                <%= product.description || "No description available." %>
+            </p>
+            <button class="buy-btn">🛒 Buy Now</button>
+        </div>
+
+        <p><a href="/">← Back to Store</a></p>
+    </main>
+</body>
+
+</html>

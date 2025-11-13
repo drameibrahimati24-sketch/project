@@ -1,0 +1,28 @@
+{
+    "name": "express-store",
+    "version": "1.0.0",
+    "description": "A simple Express.js store app with HTML and JSON routes using JSON file storage",
+    "main": "src/server.js",
+    "type": "module",
+    "scripts": {
+        "start": "nodemon src/server.js",
+        "dev": "node src/server.js"
+    },
+    "keywords": [
+        "express",
+        "store",
+        "ejs",
+        "api",
+        "nodejs"
+    ],
+    "author": "Drame Ibrahima",
+    "license": "MIT",
+    "dependencies": {
+        "dotenv": "^16.6.1",
+        "ejs": "^3.1.9",
+        "express": "^4.19.2"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.0"
+    }
+}
